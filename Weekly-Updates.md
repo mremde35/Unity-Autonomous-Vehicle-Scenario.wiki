@@ -1,0 +1,21 @@
+Welcome to the Unity-Autonomous-Vehicle-Scenario wiki!
+
+In this wiki page we keep our weekly progress up-to-date.
+
+**Week 3**
+* This week we mainly tried to get familiar with working with Unity. We read parts of the ReadMe and tried to change things within Unity.
+* During the tutorial session we decided to get an overview of the separate elements that are needed in order to run the scenario and prioritized each of them. The description can be read beneath this text. We also brainstormed about different scenarios and what different things are possible to show within each scenario.
+
+Elements of the scenario:
+1. Vehicle 1 moves towards a stopped car.
+2. Vehicle 2 (we are in vehicle 2) follows vehicle 1.
+3. Vehicle 1 swerves last minute to avoid the standing still car.
+4. Vehicle 2 has to make a decision.
+5. Vehicle 3 is driving next to vehicle 2 at the same speed.
+6. Vehicle 2 is not able to swerve and has to apply an emergency brake.
+
+Prioritized elements to implement:
+1. Vehicle 2 driving and making emergency brake.
+2. Vehicle 1 driving and making a lane change.
+3. Spawn static vehicle.
+4. Vehicle 3 constant trajectory.
