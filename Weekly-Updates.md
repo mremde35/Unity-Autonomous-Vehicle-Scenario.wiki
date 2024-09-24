@@ -23,6 +23,7 @@ Prioritized elements to implement:
 **Week 4**
 
 Figured out how to:
+- Create a separate base experiment folder
 - edit a vehicle's trajectory
 - spawn vehicles and passengers
 - custom spawn point
@@ -31,5 +32,6 @@ Figured out how to:
 To-Do
 - Spawn separate vehicle with our defined path
 - play around with vehicle speeds/accelerations/deceleration
+
 
 
