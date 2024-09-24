@@ -15,7 +15,7 @@ Elements of the scenario:
 6. Vehicle 2 is not able to swerve and has to apply an emergency brake.
 
 Prioritized elements to implement:
-1. Vehicle 2 driving and making emergency brake.
+1. Vehicle 2 driving and making emergency brake. 
 2. Vehicle 1 driving and making a lane change.
 3. Spawn static vehicle.
 4. Vehicle 3 constant trajectory.
@@ -33,5 +33,9 @@ To-Do
 - Spawn separate vehicle with our defined path
 - play around with vehicle speeds/accelerations/deceleration
 
-
+-> created four different test folders for each to work on
+Test 1: Bas
+Test 2: Max
+Test 3: Olivier
+Test 4: Deveshwer
 
