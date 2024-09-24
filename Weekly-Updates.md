@@ -39,3 +39,4 @@ Test 2: Max
 Test 3: Olivier
 Test 4: Deveshwer
 
+Test 2 -> run as pedestrian you can see the vehicle drive past
