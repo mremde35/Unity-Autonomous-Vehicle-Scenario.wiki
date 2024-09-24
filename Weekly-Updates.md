@@ -20,7 +20,7 @@ Prioritized elements to implement:
 3. Spawn static vehicle.
 4. Vehicle 3 constant trajectory.
 
-**Week 4 **
+**Week 4**
 Figured out how to:
 - edit a vehicle's trajectory
 - spawn vehicles and passengers
