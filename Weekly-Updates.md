@@ -19,3 +19,16 @@ Prioritized elements to implement:
 2. Vehicle 1 driving and making a lane change.
 3. Spawn static vehicle.
 4. Vehicle 3 constant trajectory.
+
+**Week 4 **
+Figured out how to:
+- edit a vehicle's trajectory
+- spawn vehicles and passengers
+- custom spawn point
+- vehicle stop with/without user input
+
+To-Do
+- Spawn separate vehicle with our defined path
+- play around with vehicle speeds/accelerations/deceleration
+
+
