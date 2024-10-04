@@ -42,3 +42,15 @@ Test 4: Deveshwer
 Test 2 -> run as pedestrian you can see the vehicle drive past
 
 Test 1 (Bas): I have finished the test to the extent that the autonomous car is able to drive the full starting curve onto the highway smoothly. Also, it changes lane in order to enter the highway after this. It then drives straightforward on the highway. This means the next element of the scenario is able to be added.
+
+
+**Week 5**
+
+Unity Progress:
+Test 1: Successful merge onto highway with a leading car and existing car on the highway
+
+To-Do:
+Test 3: change vehicle skins
+Test 2: implement successful emergency brake
+
+
