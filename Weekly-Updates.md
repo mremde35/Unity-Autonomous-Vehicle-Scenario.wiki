@@ -60,5 +60,6 @@ Our idea is to join multiple situations in one scenario. Have the vehicle do one
 - add a traffic jam
 - add the trajectories for the vehicles involved
 most importantly we are going to try to change the HMI to pop up green when the AV merges, and red when it brakes. 
+For this we need to enter the scripts of the HMI manager, we have tried initially but it doesn't seem so clear what can trigger a state change for the HMI. 
 
 
