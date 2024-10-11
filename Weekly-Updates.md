@@ -47,11 +47,12 @@ Test 1 (Bas): I have finished the test to the extent that the autonomous car is 
 **Week 5**
 
 Unity Progress:
-Test 1: Successful merge onto highway with a leading car and existing car on the highway
+- Test 1: Successful merge onto highway with a leading car and existing car on the highway
 
 To-Do:
-Test 3: change vehicle skins
-Test 2: implement successful emergency brake
+
+- Test 3: change vehicle skins
+- Test 2: implement successful emergency brake
 
 **Week 6**
 
