@@ -53,4 +53,11 @@ To-Do:
 Test 3: change vehicle skins
 Test 2: implement successful emergency brake
 
+**Week 6**
+
+Our idea is to join multiple situations in one scenario. Have the vehicle do one successful merge, and then an emergency brake due to traffic. In order to implement this we need to:
+- add a traffic jam
+- add the trajectories for the vehicles involved
+most importantly we are going to try to change the HMI to pop up green when the AV merges, and red when it brakes. 
+
 
