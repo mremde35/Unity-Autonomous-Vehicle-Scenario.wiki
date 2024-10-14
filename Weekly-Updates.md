@@ -63,3 +63,12 @@ most importantly we are going to try to change the HMI to pop up green when the 
 For this we need to enter the scripts of the HMI manager, we have tried initially but it doesn't seem so clear what can trigger a state change for the HMI. 
 
 
+**Week 7**
+
+To-Do:
+
+- Vehicle traffic jam
+- Copy Vehicle on highway that's in the side view mirror (make it stop once we pass)
+- Make leading car brake
+- Change trajectory of our vehicle to swerve once, then brake once it hits the traffic jam
+
