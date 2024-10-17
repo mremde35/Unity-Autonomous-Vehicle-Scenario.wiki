@@ -47,28 +47,10 @@ Test 1 (Bas): I have finished the test to the extent that the autonomous car is 
 **Week 5**
 
 Unity Progress:
-- Test 1: Successful merge onto highway with a leading car and existing car on the highway
+Test 1 (Bas): I have expanded the test Successful merge onto highway with a leading car and existing car on the highway
 
 To-Do:
+Test 3: change vehicle skins
+Test 2: implement successful emergency brake
 
-- Test 3: change vehicle skins
-- Test 2: implement successful emergency brake
-
-**Week 6**
-
-Our idea is to join multiple situations in one scenario. Have the vehicle do one successful merge, and then an emergency brake due to traffic. In order to implement this we need to:
-- add a traffic jam
-- add the trajectories for the vehicles involved
-most importantly we are going to try to change the HMI to pop up green when the AV merges, and red when it brakes. 
-For this we need to enter the scripts of the HMI manager, we have tried initially but it doesn't seem so clear what can trigger a state change for the HMI. 
-
-
-**Week 7**
-
-To-Do:
-
-- Vehicle traffic jam
-- Copy Vehicle on highway that's in the side view mirror (make it stop once we pass)
-- Make leading car brake
-- Change trajectory of our vehicle to swerve once, then brake once it hits the traffic jam
 
