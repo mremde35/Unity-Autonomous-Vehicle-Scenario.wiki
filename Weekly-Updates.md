@@ -21,6 +21,7 @@ Prioritized elements to implement:
 4. Vehicle 3 constant trajectory.
 
 **Week 4**
+
 We are figuring out how to create a scenario that can capture autonomous vehicle impact theories. It is important that our scenario makes the user think about why the vehicle is making the decision it is making and how the vehicle could improve the situation and comfort of the driver, while most importantly improving safety on the road systems.
 
 Figured out how to:
@@ -46,7 +47,7 @@ Test 1 (Bas): I have finished the test to the extent that the autonomous car is 
 
 **week 5**
 
-After some initial feedback and considerations we have decided to change our approach to the scenario slightly. We are going for a sort of 2-in-1 scenario that can accurately model our autonomus scenario and incorporate a couple more aspects so that we can elaborate on the impact a bit more. The scenario now works like this:
+After some initial feedback and considerations we have decided to change our approach to the scenario slightly. We are going for a sort of 2-in-1 scenario that can accurately model our autonomous scenario and incorporate a couple more aspects so that we can elaborate on the impact a bit more. The scenario now works like this:
 1. User vehicle merges onto the highway with a car infront of it (lead car)
 2. Successful merge
 3. Lead vehicle brakes because of an upcoming traffic jam
