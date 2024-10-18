@@ -45,6 +45,7 @@ Test 2 -> run as pedestrian you can see the vehicle drive past
 Test 1 (Bas): I have finished the test to the extent that the autonomous car is able to drive the full starting curve onto the highway smoothly. Also, it changes lane in order to enter the highway after this. It then drives straightforward on the highway. This means the next element of the scenario is able to be added.
 
 **week 5**
+
 After some initial feedback and considerations we have decided to change our approach to the scenario slightly. We are going for a sort of 2-in-1 scenario that can accurately model our autonomus scenario and incorporate a couple more aspects so that we can elaborate on the impact a bit more. The scenario now works like this:
 1. User vehicle merges onto the highway with a car infront of it (lead car)
 2. Successful merge
