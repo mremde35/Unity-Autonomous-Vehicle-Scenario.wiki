@@ -44,8 +44,16 @@ Test 2 -> run as pedestrian you can see the vehicle drive past
 
 Test 1 (Bas): I have finished the test to the extent that the autonomous car is able to drive the full starting curve onto the highway smoothly. Also, it changes lane in order to enter the highway after this. It then drives straightforward on the highway. This means the next element of the scenario is able to be added.
 
+**week 5**
+After some initial feedback and considerations we have decided to change our approach to the scenario slightly. We are going for a sort of 2-in-1 scenario that can accurately model our autonomus scenario and incorporate a couple more aspects so that we can elaborate on the impact a bit more. The scenario now works like this:
+1. User vehicle merges onto the highway with a car infront of it (lead car)
+2. Successful merge
+3. Lead vehicle brakes because of an upcoming traffic jam
+4. User vehicle swerves to next lane because it's free
+5. User vehicle has to brake because traffic is also backed up in the middle lane and can't swerve because the left lane is blocked
+6. end scenario
 
-**Week 5**
+**Week 6**
 
 Unity Progress:
 Test 1 (Bas): I have expanded the test Successful merge onto highway with a leading car and existing car on the highway
@@ -62,11 +70,13 @@ Test 2: implement successful emergency brake -> very important for our scenario 
 
 Implement HMI and change location
 
-**Week 6**
+**Week 7**
 
-Progress:
+Developments
 
 - changed the HMI to the inside of the vehicle. This way the HMI does not block the view of the road. The HMI location was initially to display messages to pedestrians so this way the focus is on the passenger inside the vehicle. 
 - added a danger HMI sign and a green HMI. Now the passenger can get an idea for what the car is doing, which situation the car is in. 
 
 - adding more vehicles with trajectories. Currently working on implementing a traffic jam to make the scenario a bit more realistic. If the user sees more cars, it is more accurate to catch the feeling of stress with many different vehicles around.
+
+- Middle lane now has a warning triangle 50m ahead of stopped car that the car has to be able to recognize that it doesn't stop because of a car, but it can detect the object and knows the connotation of this warning triangle
