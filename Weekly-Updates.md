@@ -49,11 +49,16 @@ Test 1 (Bas): I have finished the test to the extent that the autonomous car is 
 Unity Progress:
 Test 1 (Bas): I have expanded the test Successful merge onto highway with a leading car and existing car on the highway
 
+Feedback:
+The guest lecturer suggested changing the HMI colors in accordance to the situation the vehicle is in. They said they would like to have a green HMI to know the vehicle is in control of the situation. This is a good base for exploration. Using different colors to see how people feel while they are being driven by an autonomous vehicle. So we will implement this.
+
 To-Do:
 
 Test 3: change vehicle skins
 
 Test 2: implement successful emergency brake
+
+Implement HMI - change location
 
 **Week 6**
 
