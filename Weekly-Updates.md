@@ -50,7 +50,9 @@ Unity Progress:
 Test 1 (Bas): I have expanded the test Successful merge onto highway with a leading car and existing car on the highway
 
 To-Do:
+
 Test 3: change vehicle skins
+
 Test 2: implement successful emergency brake
 
 **Week 6**
