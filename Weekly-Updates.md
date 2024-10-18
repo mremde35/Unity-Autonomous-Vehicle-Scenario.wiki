@@ -53,4 +53,11 @@ To-Do:
 Test 3: change vehicle skins
 Test 2: implement successful emergency brake
 
+**Week 6**
 
+Progress:
+
+- changed the HMI to the inside
+- added a danger HMI sign and a green HMI
+
+- adding more vehicles with trajectories
