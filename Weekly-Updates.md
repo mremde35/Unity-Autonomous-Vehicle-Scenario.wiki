@@ -21,6 +21,7 @@ Prioritized elements to implement:
 4. Vehicle 3 constant trajectory.
 
 **Week 4**
+We are figuring out how to create a scenario that can capture autonomous vehicle impact theories. It is important that our scenario makes the user think about why the vehicle is making the decision it is making and how the vehicle could improve the situation and comfort of the driver, while most importantly improving safety on the road systems.
 
 Figured out how to:
 - Create a separate base experiment folder
@@ -49,6 +50,7 @@ Test 1 (Bas): I have finished the test to the extent that the autonomous car is 
 Unity Progress:
 Test 1 (Bas): I have expanded the test Successful merge onto highway with a leading car and existing car on the highway
 
+
 Feedback:
 The guest lecturer suggested changing the HMI colors in accordance to the situation the vehicle is in. They said they would like to have a green HMI to know the vehicle is in control of the situation. This is a good base for exploration. Using different colors to see how people feel while they are being driven by an autonomous vehicle. So we will implement this.
 
@@ -56,15 +58,15 @@ To-Do:
 
 Test 3: change vehicle skins
 
-Test 2: implement successful emergency brake
+Test 2: implement successful emergency brake -> very important for our scenario in order to accurately create an emergency situation
 
-Implement HMI - change location
+Implement HMI and change location
 
 **Week 6**
 
 Progress:
 
-- changed the HMI to the inside
-- added a danger HMI sign and a green HMI
+- changed the HMI to the inside of the vehicle. This way the HMI does not block the view of the road. The HMI location was initially to display messages to pedestrians so this way the focus is on the passenger inside the vehicle. 
+- added a danger HMI sign and a green HMI. Now the passenger can get an idea for what the car is doing, which situation the car is in. 
 
-- adding more vehicles with trajectories
+- adding more vehicles with trajectories. Currently working on implementing a traffic jam to make the scenario a bit more realistic. If the user sees more cars, it is more accurate to catch the feeling of stress with many different vehicles around.
