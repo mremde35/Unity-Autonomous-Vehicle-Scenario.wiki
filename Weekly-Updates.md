@@ -41,9 +41,9 @@ Test 2: Max
 Test 3: Olivier
 Test 4: Deveshwer
 
-Test 2 -> run as pedestrian you can see the vehicle drive past
-
-Test 1 (Bas): I have finished the test to the extent that the autonomous car is able to drive the full starting curve onto the highway smoothly. Also, it changes lane in order to enter the highway after this. It then drives straightforward on the highway. This means the next element of the scenario is able to be added.
+Developments:
+The test is now able to be run with a pedestrian and using the pedestrian's view, the situation can be looked at from the outside.
+Another development is that the autonomous car is able to drive the full starting curve onto the highway smoothly. Also, it changes lane in order to enter the highway after this. It then drives straightforward on the highway. This means the next element of the scenario is able to be added.
 
 **week 5**
 
@@ -56,10 +56,7 @@ After some initial feedback and considerations we have decided to change our app
 6. end scenario
 
 **Week 6**
-
-Unity Progress:
-Test 1 (Bas): I have expanded the test Successful merge onto highway with a leading car and existing car on the highway
-
+The cars' trajectories have been implemented and need some slight tweaking. Some vehicles need to be added that are already on the highway. Some need to be added that block our car from merging.
 
 Feedback:
 The guest lecturer suggested changing the HMI colors in accordance to the situation the vehicle is in. They said they would like to have a green HMI to know the vehicle is in control of the situation. This is a good base for exploration. Using different colors to see how people feel while they are being driven by an autonomous vehicle. So we will implement this.
@@ -82,3 +79,7 @@ Developments
 - adding more vehicles with trajectories. Currently working on implementing a traffic jam to make the scenario a bit more realistic. If the user sees more cars, it is more accurate to catch the feeling of stress with many different vehicles around.
 
 - Middle lane now has a warning triangle 50m ahead of stopped car that the car has to be able to recognize that it doesn't stop because of a car, but it can detect the object and knows the connotation of this warning triangle
+
+- Changed some car colors around in order to add in some variation and maybe even a small level of distraction.
+
+- Adding in a distraction on the bridge. This is designed to pull the viewers attention to the bridge and away from the traffic situation. This would add in the feeling of looking back down and suddenly feeling surprised by the stationary vehicles.
