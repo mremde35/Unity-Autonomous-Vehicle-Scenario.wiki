@@ -3,7 +3,7 @@ Weekly updates can be found in the folder 'weekly updates'
 
 **Introduction**
 
-This is a autonomous vehicle scenario developed in Unity by 4 TU/Eindhoven students for the class Automotive Societal Factors.
+This is an autonomous vehicle scenario developed in Unity by 4 TU/Eindhoven students for the class Automotive Societal Factors.
 
 **Disclaimer:** This is not a programming course, it's a course meant to show the potential impact autonomous vehicles can have on our society. According to this, the Unity scenario could look much prettier and be much more refined, but the purpose is to show the concept, and not how good we are at using the program.
 
@@ -12,6 +12,8 @@ The scenario goes as follows:
 2. There is a vehicle in front, which all of a sudden comes to a stop due to an obstacle on the highway (traffic jam)
 3. your vehicle merges because the left lane is free. 
 4. However, the vehicle then encounters the traffic jam again in the new lane. This time it is a vehicle that is broken down and has a warning triangle set down 30m behind it. Your vehicle must brake because the left lane is not free.
+
+During the scenario you may encounter certain distractions. These are designed to show that, while your gaze may wander, the computer is always focused on the scenario in front of it.
 
 There is a Human-Machine-Interface in the vehicle. It can be off, show a danger or an "all-clear".
 
@@ -24,6 +26,7 @@ There is a Human-Machine-Interface in the vehicle. It can be off, show a danger 
 Following theories are explored:
 - effect of HMI color on situational perception of passenger 
 - in what ways could the vehicle handle the emergency situation better than a human driver?
+- Effect of visual distractions on the user
 
 The user is asked to explain their feeling in the car.
 
@@ -41,7 +44,9 @@ Our Human-Machine Interface communicates the vehicle's status and potential dang
 
 **Theory behind scenario**
 
-This project explores two key theoretical concepts in autonomous vehicle design and human-computer interaction. First, we investigate the effect of HMI color on the situational perception of passengers. This builds on established color psychology research, which suggests that color can significantly influence human emotions and risk perception. In our scenario, we're particularly interested in how the red "Danger" signal might heighten passenger awareness and whether the green "All-Clear" signal effectively reduces anxiety during normal operation. The second theory we're exploring relates to the comparative performance of autonomous vehicles versus human drivers in emergency situations. This draws from research in human factors and cognitive psychology, which indicates that AI systems can potentially react faster and more consistently than human drivers, especially in complex traffic scenarios. By adding a warning triangle, it can be highlighted that the vehicle can recognize the warning object and understand the context of it. We chose to present users with a sudden braking scenario in order to gather insights into passenger trust and perception of AI driving capabilities compared to their own.
+This project explores multiple theoretical concepts in autonomous vehicle design and human-computer interaction. First, we investigate the effect of HMI color on the situational perception of passengers. This builds on established color psychology research, which suggests that color can significantly influence human emotions and risk perception. In our scenario, we're particularly interested in how the red "Danger" signal might heighten passenger awareness and whether the green "All-Clear" signal effectively reduces anxiety during normal operation. The second theory we're exploring relates to the comparative performance of autonomous vehicles versus human drivers in emergency situations. This draws from research in human factors and cognitive psychology, which indicates that AI systems can potentially react faster and more consistently than human drivers, especially in complex traffic scenarios. By adding a warning triangle, it can be highlighted that the vehicle can recognize the warning object and understand the context of it. Another theory we are investigating is the effect of visual distractions on the user. By adding in a visual distraction, it can be shown once again that the car might be more more capable of keeping the situation under control than the user. 
+
+We chose to present users with a sudden braking scenario in order to gather insights into passenger trust and perception of AI driving capabilities compared to their own.
 
 **User Experience Assessment**
 
@@ -57,4 +62,5 @@ The highway merging and sudden braking scenario we've chosen to simulate represe
 We created a scenario that we think can showcase some aspects of autonomous driving and its impact on traffic systems and society, but it's important to exxplain the limitations of our simulation.
 Firstly, the physics model in Unity, while advanced, doesn't perfectly replicate real-world vehicle dynamics, especially in complex scenarios like emergency braking or rapid lane changes. This may result in slightly unrealistic movement patterns. Secondly, our simulation simplifies certain aspects of sensor technology and environmental factors. Real autonomous vehicles rely on a complex array of sensors (LIDAR, radar, cameras) that must function accurately in various weather and lighting conditions – elements that are challenging to fully replicate in our current setup. Additionally, the AI decision-making algorithms in our simulation are necessarily simplified compared to the deep learning models used in actual autonomous vehicles. 
 Another limitation is that it might be difficult to model exactly how the passenger will feel. It's different when the passenger is in real danger or sitting in a classroom safely with a simulated danger situation. 
+
 These limitations mean that while our scenario provides valuable insights, it should be viewed as a conceptual exploration rather than a high-fidelity representation of autonomous vehicle capabilities.  Despite these constraints, the simulation serves its primary purpose: to illustrate key concepts and stimulate discussion about the societal implications of autonomous vehicles.
