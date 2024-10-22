@@ -1,6 +1,8 @@
 **Welcome to the Unity-Autonomous-Vehicle-Scenario wiki!**
 Weekly updates can be found in the folder 'weekly updates'
 
+**Introduction**
+
 This is a autonomous vehicle scenario developed in Unity by 4 TU/Eindhoven students for the class Automotive Societal Factors.
 
 **Disclaimer:** This is not a programming course, it's a course meant to show the potential impact autonomous vehicles can have on our society. According to this, the Unity scenario could look much prettier and be much more refined, but the purpose is to show the concept, and not how good we are at using the program.
@@ -9,7 +11,7 @@ The scenario goes as follows:
 1. You are sitting in an autonomous vehicle which is merging on to the highway
 2. There is a vehicle in front, which all of a sudden comes to a stop due to an obstacle on the highway (traffic jam)
 3. your vehicle merges because the left lane is free. 
-4. However, the vehicle then encounters the traffic jam in the new lane and must brake because the left lane is not free.
+4. However, the vehicle then encounters the traffic jam again in the new lane. This time it is a vehicle that is broken down and has a warning triangle set down 30m behind it. Your vehicle must brake because the left lane is not free.
 
 There is a Human-Machine-Interface in the vehicle. It can be off, show a danger or an "all-clear".
 
@@ -39,7 +41,7 @@ Our Human-Machine Interface communicates the vehicle's status and potential dang
 
 **Theory behind scenario**
 
-This project explores two key theoretical concepts in autonomous vehicle design and human-computer interaction. First, we investigate the effect of HMI color on the situational perception of passengers. This builds on established color psychology research, which suggests that color can significantly influence human emotions and risk perception. In our scenario, we're particularly interested in how the red "Danger" signal might heighten passenger awareness and whether the green "All-Clear" signal effectively reduces anxiety during normal operation. The second theory we're exploring relates to the comparative performance of autonomous vehicles versus human drivers in emergency situations. This draws from research in human factors and cognitive psychology, which indicates that AI systems can potentially react faster and more consistently than human drivers, especially in complex traffic scenarios. By presenting users with a sudden braking scenario, we aim to gather insights into passenger trust and perception of AI driving capabilities compared to their own.
+This project explores two key theoretical concepts in autonomous vehicle design and human-computer interaction. First, we investigate the effect of HMI color on the situational perception of passengers. This builds on established color psychology research, which suggests that color can significantly influence human emotions and risk perception. In our scenario, we're particularly interested in how the red "Danger" signal might heighten passenger awareness and whether the green "All-Clear" signal effectively reduces anxiety during normal operation. The second theory we're exploring relates to the comparative performance of autonomous vehicles versus human drivers in emergency situations. This draws from research in human factors and cognitive psychology, which indicates that AI systems can potentially react faster and more consistently than human drivers, especially in complex traffic scenarios. By adding a warning triangle, it can be highlighted that the vehicle can recognize the warning object and understand the context of it. We chose to present users with a sudden braking scenario in order to gather insights into passenger trust and perception of AI driving capabilities compared to their own.
 
 **User Experience Assessment**
 
