@@ -9,9 +9,9 @@ This is an autonomous vehicle scenario developed in Unity by 4 TU/Eindhoven stud
 
 The scenario goes as follows:
 1. You are sitting in an autonomous vehicle which is merging on to the highway
-2. There is a vehicle in front, which all of a sudden comes to a stop due to an obstacle on the highway (traffic jam)
-3. your vehicle merges because the left lane is free. 
-4. However, the vehicle then encounters the traffic jam again in the new lane. This time it is a vehicle that is broken down and has a warning triangle set down 30m behind it. Your vehicle must brake because the left lane is not free.
+2. There is a vehicle in front, which all of a sudden comes to a stop due to a traffic jam
+3. your vehicle merges to the left because the left lane is free. 
+4. However, the vehicle then encounters the traffic jam again in the new lane. This time it is a vehicle that is broken down and has a warning triangle set down behind it. Your vehicle must brake because the left lane is not free.
 
 During the scenario you may encounter certain distractions. These are designed to show that, while your gaze may wander, the computer is always focused on the scenario in front of it.
 
