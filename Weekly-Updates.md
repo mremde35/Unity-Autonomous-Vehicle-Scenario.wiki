@@ -56,6 +56,7 @@ After some initial feedback and considerations we have decided to change our app
 6. end scenario
 
 **Week 6**
+
 The cars' trajectories have been implemented and need some slight tweaking. Some vehicles need to be added that are already on the highway. Some need to be added that block our car from merging.
 
 Feedback:
