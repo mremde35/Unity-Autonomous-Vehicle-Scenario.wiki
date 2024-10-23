@@ -71,7 +71,7 @@ The highway merging and sudden braking scenario we've chosen to simulate represe
 
 **Technical Limitations**
 
-We created a scenario that we think can showcase some aspects of autonomous driving and its impact on traffic systems and society, but it's important to exxplain the limitations of our simulation.
+We created a scenario that we think can showcase some aspects of autonomous driving and its impact on traffic systems and society, but it's important to explain the limitations of our simulation.
 Firstly, the physics model in Unity, while advanced, doesn't perfectly replicate real-world vehicle dynamics, especially in complex scenarios like emergency braking or rapid lane changes. This may result in slightly unrealistic movement patterns. Secondly, our simulation simplifies certain aspects of sensor technology and environmental factors. Real autonomous vehicles rely on a complex array of sensors (LIDAR, radar, cameras) that must function accurately in various weather and lighting conditions – elements that are challenging to fully replicate in our current setup. Additionally, the AI decision-making algorithms in our simulation are necessarily simplified compared to the deep learning models used in actual autonomous vehicles. 
 Another limitation is that it might be difficult to model exactly how the passenger will feel. It's different when the passenger is in real danger or sitting in a classroom safely with a simulated danger situation. 
 
