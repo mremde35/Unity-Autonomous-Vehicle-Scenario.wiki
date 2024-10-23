@@ -55,6 +55,11 @@ This project explores multiple theoretical concepts in autonomous vehicle design
 
 We chose to present users with a sudden braking scenario in order to gather insights into passenger trust and perception of AI driving capabilities compared to their own.
 
+
+![WhatsApp Image 2024-10-23 at 11 56 03](https://github.com/user-attachments/assets/3b9c9979-b4e4-4c2d-9d96-9503d7a9e63c)
+
+
+
 **User Experience Assessment**
 
 To gain a comprehensive understanding of the user's experience in our autonomous vehicle scenario, we've developed a set of targeted questions. These questions are designed to probe various aspects of the passenger experience, including perceived safety, situational awareness, and preferences for information display. For instance, "Do you think the vehicle handled the situation well?" aims to assess overall trust in the AI's decision-making. "What would you have done differently?" encourages users to compare the AI's actions with their own instincts, potentially highlighting areas where human and machine approaches diverge. Questions like "Did you feel safe?" and "Were you aware of the danger of the situation?" directly address the critical issues of passenger comfort and situational awareness in autonomous vehicles. We also include forward-looking questions such as "Do you want to be aware of the danger?" and "Should it be green during emergency braking to show that the car is handling the situation?" These questions explore user preferences for information transparency and help us understand how to balance reassurance with accurate situation reporting. By covering these various aspects, our assessment aims to provide valuable insights into user trust, comfort, and information needs in autonomous vehicles, which are crucial factors in the broader adoption and acceptance of this technology.
