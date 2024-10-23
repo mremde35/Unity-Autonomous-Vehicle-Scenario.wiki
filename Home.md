@@ -38,6 +38,13 @@ Following questions can be used to get an accurate overview of the user's experi
 - Do you want to be aware of the danger? 
 - Should it be green during emergency braking to show that the car is handling the situation? 
 
+**Visual Distraction**
+
+We incorporated a visual distraction for the passenger on the bridge. There is a farmer's protest that is designed to capture the passenger's attention in order to show that you (as a passenger) would get distracted, whereas the vehicle would not be bothered by it. By adding this we aim to create a surprise effect that many people who cause crashes have, due to being distracted by something.
+
+![WhatsApp Image 2024-10-23 at 11 55 11](https://github.com/user-attachments/assets/8742bbd5-e60f-43d5-bc38-c9ff9c9c9058)
+
+
 **HMI Design**
 
 Our Human-Machine Interface communicates the vehicle's status and potential dangers to passengers. We've implemented two primary states: a "Danger" alert displayed in red, and an "All-Clear" signal in green. This color scheme was chosen based on color associations in traffic systems like stop lights and stop signs, where red typically indicates danger or the need to stop and green signifies safety or permission to proceed. The simplicity of the design aims to convey information to the passenger quickly and clearly, which is important for the passenger/user to feel safe and want to use the HAD system. We considered maybe using green as a way to show that even in an emergency situation  the car communicates that it is in control, but we feel that it is more appropriate to show that the passenger might be in danger and can prepare (potentially by bracing for impact). Our design aligns with current trends in autonomous vehicle interfaces, which prioritize clear, unambiguous communication to build trust between the passenger and the vehicle's AI systems.
@@ -64,3 +71,11 @@ Firstly, the physics model in Unity, while advanced, doesn't perfectly replicate
 Another limitation is that it might be difficult to model exactly how the passenger will feel. It's different when the passenger is in real danger or sitting in a classroom safely with a simulated danger situation. 
 
 These limitations mean that while our scenario provides valuable insights, it should be viewed as a conceptual exploration rather than a high-fidelity representation of autonomous vehicle capabilities.  Despite these constraints, the simulation serves its primary purpose: to illustrate key concepts and stimulate discussion about the societal implications of autonomous vehicles.
+
+**Recommendations for further improvement**
+If we had more time to work on the situation:
+- Add more vehicles to increase realism
+- Continue on after the warning triangle
+- Change the lead vehicle to a truck in order to block more view of surroundings
+- Increase speeds to highway speeds (this would require slight differences in the scenario)
+
